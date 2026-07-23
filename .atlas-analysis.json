@@ -1,0 +1,112 @@
+{
+  "projectType": "general",
+  "projectName": "AI Protocol Kit",
+  "projectDescription": "A collection of practical behavioral contracts and operational protocols for making AI-assisted work more structured, inspectable, and repeatable across common developer and content workflows.",
+  "theme": "palm",
+  "primaryColor": "#5B4FBE",
+  "lightColor": "#EDE9FF",
+  "darkColor": "#2D2660",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "how-to-use",
+              "protocol-map"
+            ]
+          },
+          {
+            "group": "Minimal Stacks",
+            "pages": [
+              "stacks/publish-github-repo",
+              "stacks/public-project-page",
+              "stacks/review-findings",
+              "stacks/reason-hard-task",
+              "stacks/complex-ai-session"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Protocols",
+        "groups": [
+          {
+            "group": "Shape the Work",
+            "pages": [
+              "protocols/idea-shaping",
+              "protocols/pre-task-expansion",
+              "protocols/structural-shaping",
+              "protocols/system-reading"
+            ]
+          },
+          {
+            "group": "Brief the Artifact",
+            "pages": [
+              "protocols/output-for-real-readers",
+              "protocols/html-page-tool-briefing"
+            ]
+          },
+          {
+            "group": "Review and Findings",
+            "pages": [
+              "protocols/field-findings-bugs",
+              "protocols/phi-lens"
+            ]
+          },
+          {
+            "group": "GitHub and Publication",
+            "pages": [
+              "protocols/github-repo-publication",
+              "protocols/github-readme-framing",
+              "protocols/github-pages-discovery",
+              "protocols/github-badge-telemetry",
+              "protocols/public-page-publication",
+              "protocols/html-website-discovery"
+            ]
+          },
+          {
+            "group": "Agentic Sessions",
+            "pages": [
+              "protocols/gpt-agentic-posture",
+              "protocols/triad-orchestration",
+              "protocols/powershell-winforms"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Behavioral contracts that govern AI session posture, output style, and stop conditions",
+    "Structured intake and gate-based protocols for preventing premature synthesis",
+    "GitHub publication and README authoring workflows built on real repository evidence",
+    "Discovery-layer generation protocols for GitHub Pages and static HTML sites",
+    "Multi-actor AI orchestration with authority ordering and advisory-only review patterns",
+    "Field findings capture system with epistemic labeling and promotion thresholds",
+    "PHI-Lens constraint interaction protocol for non-trivial, multi-constraint tasks",
+    "PowerShell WinForms app generation contract with tiered safety rules"
+  ],
+  "publicApiSurface": [
+    "Idea Shaping Protocol v1",
+    "Pre-Task Expansion Protocol v1",
+    "Structural Shaping Protocol v1",
+    "System Reading Protocol v0.2",
+    "Output for Real Readers Protocol v2",
+    "HTML Page & Tool Briefing Protocol v2",
+    "Field Findings & Bugs Protocol v2",
+    "PHI-Lens Protocol v4.a",
+    "GitHub Repository Publication Preparation Protocol v2",
+    "GitHub README Framing and Authoring Protocol v2",
+    "GitHub Pages Discovery Set Protocol v1",
+    "GitHub Badge, Telemetry & Counter Protocol v1.2.3",
+    "Public Page Publication Protocol v2",
+    "HTML and Website Discovery Set Protocol v1.2",
+    "GPT Agentic Posture Contract",
+    "Triad AI Orchestration Protocol v3",
+    "PowerShell WinForms App Generator Protocol v1"
+  ]
+}

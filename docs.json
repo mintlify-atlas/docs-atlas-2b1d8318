@@ -1,72 +1,95 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "AI Protocol Kit",
+  "theme": "palm",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
-  },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "primary": "#5B4FBE",
+    "light": "#EDE9FF",
+    "dark": "#2D2660"
   },
   "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
     "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "type": "github",
+      "href": "https://github.com/xxyoudeadpunkxx/ai-protocol-kit"
     }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "github": "https://github.com/xxyoudeadpunkxx/ai-protocol-kit"
     }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "how-to-use",
+              "protocol-map"
+            ]
+          },
+          {
+            "group": "Minimal Stacks",
+            "pages": [
+              "stacks/publish-github-repo",
+              "stacks/public-project-page",
+              "stacks/review-findings",
+              "stacks/reason-hard-task",
+              "stacks/complex-ai-session"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Protocols",
+        "groups": [
+          {
+            "group": "Shape the Work",
+            "pages": [
+              "protocols/idea-shaping",
+              "protocols/pre-task-expansion",
+              "protocols/structural-shaping",
+              "protocols/system-reading"
+            ]
+          },
+          {
+            "group": "Brief the Artifact",
+            "pages": [
+              "protocols/output-for-real-readers",
+              "protocols/html-page-tool-briefing"
+            ]
+          },
+          {
+            "group": "Review and Findings",
+            "pages": [
+              "protocols/field-findings-bugs",
+              "protocols/phi-lens"
+            ]
+          },
+          {
+            "group": "GitHub and Publication",
+            "pages": [
+              "protocols/github-repo-publication",
+              "protocols/github-readme-framing",
+              "protocols/github-pages-discovery",
+              "protocols/github-badge-telemetry",
+              "protocols/public-page-publication",
+              "protocols/html-website-discovery"
+            ]
+          },
+          {
+            "group": "Agentic Sessions",
+            "pages": [
+              "protocols/gpt-agentic-posture",
+              "protocols/triad-orchestration",
+              "protocols/powershell-winforms"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

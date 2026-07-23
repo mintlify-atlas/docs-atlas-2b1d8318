@@ -1,0 +1,121 @@
+---
+title: "Protocol Map: All 17 Protocols by Lane and Use Case"
+sidebarTitle: "Protocol Map"
+description: "A complete reference map of all 17 AI Protocol Kit protocols organized by lane. Match your workflow situation to the right behavioral contract."
+---
+
+This page is the complete reference for all 17 protocols in the AI Protocol Kit, organized by the failure mode they address. Each lane groups protocols that share a common problem class — the kind of work that breaks down in predictable ways when the AI has no explicit behavioral contract. Find the lane that matches your situation, then pick the protocol closest to the specific failure you want to prevent.
+
+## Shape the Work
+
+Use these protocols when the task is ambiguous, premature, overloaded, or underspecified. This is the failure mode where AI collapses fuzzy input into a confident answer before the real constraints, structure, or success criteria are visible. The protocols in this lane force shaping before synthesis — they keep the AI in an exploration and constraint-extraction mode until the structure is stable enough for execution.
+
+<CardGroup cols={2}>
+  <Card title="Idea Shaping Protocol v1" icon="lightbulb" href="/protocols/idea-shaping">
+    Turn a rough idea into a clear, constraint-tested structure before asking AI to write, plan, design, or build anything. Operates in explicit ALIGNMENT and DRAFTING modes with a required gate between them.
+  </Card>
+  <Card title="Pre-Task Expansion Protocol v1" icon="arrow-up-right-dots" href="/protocols/pre-task-expansion">
+    Stop the AI from collapsing too quickly into the obvious answer by exposing alternative readings, tensions, and the surrounding shape of the problem before any output is produced.
+  </Card>
+  <Card title="Structural Shaping Protocol v1" icon="sitemap" href="/protocols/structural-shaping">
+    Shape ambiguous input into operational form before synthesis, with gates, evidence level, source boundaries, and artifact direction made explicit before drafting begins.
+  </Card>
+  <Card title="System Reading Protocol v0.2" icon="radar" href="/protocols/system-reading">
+    Read the gap between declared intent and observable behavior to extract the operative principle of a system — without premature solutions or invented explanations.
+  </Card>
+</CardGroup>
+
+## Brief the Artifact
+
+Use these protocols when the AI needs a clear brief before writing, building, or structuring output. Without a brief, AI defaults to a generic format that fits no particular reader, platform, or purpose. These protocols close the brief before anything is drafted.
+
+<CardGroup cols={2}>
+  <Card title="Output for Real Readers Protocol v2" icon="users" href="/protocols/output-for-real-readers">
+    Write guides, README text, emails, pages, forms, instructions, or any reader-facing material with reader, purpose, tone, constraints, and language closed before drafting begins.
+  </Card>
+  <Card title="HTML Page & Tool Briefing Protocol v2" icon="code" href="/protocols/html-page-tool-briefing">
+    Guide an AI from raw intake to a complete implementation brief for a static HTML page, web surface, or local tool — before a single line of markup is written.
+  </Card>
+</CardGroup>
+
+## Review Findings and Evidence
+
+Use these protocols when the job is inspection, bugs, uncertainty, evidence, or claim control. Findings collapse when evidence and inference get mixed together — these protocols keep them structurally separate.
+
+<CardGroup cols={2}>
+  <Card title="Field Findings & Bugs Protocol v2" icon="bug" href="/protocols/field-findings-bugs">
+    Capture findings and bugs as structured artifacts while keeping evidence, inference, uncertainty, relations, and later promotion explicitly separated. Prevents confident-sounding summaries from burying what was actually observed.
+  </Card>
+  <Card title="System Reading Protocol v0.2" icon="radar" href="/protocols/system-reading">
+    Read the gap between declared intent and observable behavior to extract the operative principle of a system — without premature solutions or invented explanations.
+  </Card>
+</CardGroup>
+
+## Reasoning, Constraints & System Reading
+
+Use these protocols when the task needs expansion, system interpretation, or constraint-aware reasoning before output. These are the cases that are not just unclear — they are structurally easy to misread, over-simplify, or resolve with a flat compromise that hides the dominant force.
+
+<CardGroup cols={2}>
+  <Card title="Pre-Task Expansion Protocol v1" icon="arrow-up-right-dots" href="/protocols/pre-task-expansion">
+    Expose alternative readings, tensions, and surrounding shape before committing to an answer. Prevents the AI from over-fitting to the first plausible interpretation.
+  </Card>
+  <Card title="System Reading Protocol v0.2" icon="radar" href="/protocols/system-reading">
+    Extract the operative principle of a system by reading what it actually does — not what it claims to do. Useful when declared intent and observable behavior diverge.
+  </Card>
+  <Card title="PHI-Lens Protocol v4.a" icon="aperture" href="/protocols/phi-lens">
+    Handle non-trivial tasks where constraints interact and a flat compromise would hide the dominant force, counterforce, or asymmetry. Uses an internal lens and coupling model to structure constraint interaction before output.
+  </Card>
+</CardGroup>
+
+## GitHub / Public Repo & Page Publishing
+
+Use these protocols when the work touches GitHub, Pages, README files, public pages, discovery files, badges, or publication hygiene. GitHub publication has its own class of failure modes — wrong paths, missing metadata, incorrect discovery files, premature pushes, and README copy that performs rather than informs.
+
+<CardGroup cols={2}>
+  <Card title="GitHub Repository Publication Preparation Protocol v2" icon="github" href="/protocols/github-repo-publication">
+    Prepare a repository for clean GitHub publication, with project classification, workspace and risk audit, minimal file decisions, GitHub feature choices, and explicit confirmation before commits, remotes, Pages, or push.
+  </Card>
+  <Card title="GitHub README Framing and Authoring Protocol v2" icon="file-pen" href="/protocols/github-readme-framing">
+    Write or restructure a GitHub repository README from repository evidence, reader fit, and the real job the README must perform — not from a generic template.
+  </Card>
+  <Card title="GitHub Pages Discovery Set Protocol v1" icon="globe" href="/protocols/github-pages-discovery">
+    Prepare GitHub Pages user, org, or project sites with correct publication roots, discovery files, canonical URLs, sitemap, robots handling, and low-noise machine-readable footer links — without breaking GitHub Pages path rules.
+  </Card>
+  <Card title="GitHub Badge, Telemetry & Counter Protocol v1.2.3" icon="chart-bar" href="/protocols/github-badge-telemetry">
+    Decide which badges, counters, analytics, traffic checks, or validation checks make sense for a GitHub repo or GitHub Page — without adding vanity widgets that track nothing real.
+  </Card>
+  <Card title="Public Page Publication Protocol v2" icon="browser" href="/protocols/public-page-publication">
+    Prepare, restructure, or publish a public page, landing page, showcase, portfolio page, documentation entrypoint, or GitHub Pages site with page role, audience, metadata, accessibility, links, visual identity, and publication risks closed before deploy or push.
+  </Card>
+  <Card title="HTML and Website Discovery Set Protocol v1.2" icon="satellite-dish" href="/protocols/html-website-discovery">
+    Prepare static HTML pages or websites with machine-readable discovery files, head metadata, canonical URLs, sitemap, robots rules, and low-noise footer links for correct indexing and discoverability.
+  </Card>
+</CardGroup>
+
+## Govern Agentic Sessions
+
+Use these protocols when the AI must operate with tools, files, repo state, review loops, or multi-pass control. This is the failure mode where AI acts without adequate behavioral rails — approving its own work, inventing file contents, treating chat summaries as repository truth, or failing to maintain a coherent execution state across multiple steps.
+
+<CardGroup cols={2}>
+  <Card title="GPT Agentic Posture Contract" icon="robot" href="/protocols/gpt-agentic-posture">
+    Make ChatGPT work more like a tool-aware system analyst: grounded in real files and artifacts, ledger-based, verification-oriented, and willing to stop when the task is not ready. Uses a Canvas execution ledger for multi-step sessions.
+  </Card>
+  <Card title="Triad AI Orchestration Protocol v3" icon="triangle" href="/protocols/triad-orchestration">
+    Run a review loop between an executing AI near the real target and a reviewing AI over snapshots, repo state, diffs, or files — while preserving target authority and patch evidence. Requires the human as the only bridge between the two AI actors.
+  </Card>
+  <Card title="PHI-Lens Protocol v4.a" icon="aperture" href="/protocols/phi-lens">
+    Handle complex, constraint-heavy sessions where the active lenses and borders need explicit coupling to prevent flat compromise outputs. Also used as a reasoning governor in agentic contexts.
+  </Card>
+</CardGroup>
+
+<Note>
+Some protocols appear in more than one lane. That is intentional. System Reading Protocol v0.2, for example, is useful both when shaping ambiguous work and when doing constraint-aware reasoning — because the underlying job (reading real behavior instead of declared intent) is the same in both contexts. PHI-Lens Protocol v4.a similarly spans reasoning and agentic session governance. The lane a protocol appears in does not limit where it can be used — it describes the failure modes it was built to address.
+</Note>
+
+<Warning>
+**Canvas compatibility note for GPT Agentic Posture Contract**
+
+The GPT Agentic Posture Contract depends on Canvas as a separate, persistent execution ledger. Since OpenAI's May 28, 2026 GPT-5.5 update, Canvas is no longer available in GPT-5.5 Instant or GPT-5.5 Thinking. Without Canvas, the contract cannot provide full agentic execution — the AI itself will declare the contract degraded if Canvas is unavailable.
+
+The contract remains useful as posture guidance in degraded mode, but it should not be treated as a full agentic execution protocol without Canvas. A limited workaround may still exist in some ChatGPT sessions — opening Canvas before invoking the contract in a model or flow where Canvas is still accessible — but this is fragile, UI-dependent, and not contractual.
+</Warning>
