@@ -1,7 +1,7 @@
 ---
 title: "GitHub Badge, Telemetry & Counter Protocol v1.2.3"
 sidebarTitle: "Badge & Telemetry"
-description: "A structured decision protocol for choosing which badges, counters, telemetry, and signal layers are justified on a GitHub repo or GitHub Page — not which look good."
+description: "Protocol for choosing which badges, counters, telemetry, and signal layers are justified on a GitHub repo or GitHub Pages surface, not which look good."
 ---
 
 Signals are not decoration. A signal — whether a badge, counter, analytics tag, validation script, verification workflow, external signal service, or traffic review — is justified only when it improves understanding, verification, observability, maintenance, reuse confidence, or operational decision-making. This protocol governs how an AI decides which signal layers are appropriate for a GitHub repository or GitHub Pages surface. It does not govern publication packages, licensing choices, repository identity, discovery files, or release strategy.
@@ -788,6 +788,7 @@ Output must not contain:
 
 ## Blocked Output Template
 
+```text
 SIGNAL SET BLOCKED REPORT
 
 Repository:
@@ -810,6 +811,7 @@ Not evaluated yet:
 - telemetry / analytics
 - external services
 - public signal rollout
+```
 
 ---
 

@@ -1,7 +1,7 @@
 ---
-title: "Field Findings & Bugs Protocol v2: Capture Without Premature Closure"
+title: "Field Findings & Bugs Protocol v2: Capture Without Closure"
 sidebarTitle: "Field Findings & Bugs"
-description: "Field Findings & Bugs Protocol v2 governs how AI captures, holds, compares, and promotes findings during review — preventing weak records, false generalization, and premature clustering."
+description: "Governs how AI captures, holds, and promotes findings during review — preventing premature closure, false generalization, and convergence by momentum."
 ---
 
 The Field Findings & Bugs Protocol v2 governs how an AI captures, holds, compares, and promotes findings and bugs as structured artifacts during live review or analytical work. It is not a patch spec, a task plan, or a summary style guide. Its job is to prevent weak findings, weak bug records, premature clustering, false generalization, and convergence by momentum — the failure modes that occur when an AI starts from the first salient point and builds structure immediately, rather than opening the field first and letting the full problem space become visible before drawing conclusions.
@@ -57,7 +57,7 @@ Do not introduce structural frameworks, categorization schemes, or classificatio
 Any individual finding exists inside a larger system. Before promoting a finding, consider where it sits in that volume — whether its consequences stay local or propagate further. A local surface defect may have corridor-level or system-level consequences.
 </Accordion>
 
-<Accordion title="local surface ≠ local consequence">
+<Accordion title="local surface != local consequence">
 The location where a finding is observed is not the same as the scope of its impact. A bug on a narrow surface may invalidate wider logic. A finding that appears bounded may reveal a structural flaw. Always distinguish observation surface from consequence boundary.
 </Accordion>
 
@@ -127,7 +127,7 @@ A findings file is a disciplined holding field for live analytical pressure. It 
 
 Every finding captured under this protocol must follow this record shape. Fields may not be omitted. If a field cannot be filled, its uncertainty must be stated explicitly.
 
-```
+```markdown
 ID:
 Surface:
 Verified:

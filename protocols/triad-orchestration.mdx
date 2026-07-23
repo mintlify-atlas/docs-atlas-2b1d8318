@@ -1,7 +1,7 @@
 ---
-title: "Triad AI Orchestration Protocol v3: Executor, Reviewer, and Human in the Loop"
+title: "Triad AI Orchestration Protocol v3: Review and Execution"
 sidebarTitle: "Triad Orchestration"
-description: "Triad AI Orchestration Protocol v3 defines a three-actor model where AI_EXEC acts near the real target, AI_REVIEW gives advisory-only proposals, and the human operator mediates all exchanges."
+description: "Three-actor AI orchestration — OP mediates between AI_EXEC and advisory-only AI_REVIEW to prevent false convergence in complex AI sessions."
 ---
 
 This protocol governs complex AI-assisted sessions that require separation between an executing AI (near the real target) and a reviewing AI (working over snapshots or references). The human operator is the only bridge between them. It was designed to prevent a common failure mode in multi-AI workflows: false convergence, where two AI systems reinforce each other's claims without either one having verified ground truth. The protocol enforces that AI_REVIEW is permanently advisory, AI_EXEC is treated as an observed external actor rather than a trusted peer, and the real target only changes when the human operator decides to apply a change outside of AI_REVIEW.
@@ -37,10 +37,6 @@ AI_EXEC  <->  OP  <->  AI_REVIEW
 <Warning>
   **Direct AI-to-AI contact is forbidden.** AI\_EXEC and AI\_REVIEW are not directly connected. OP mediates every exchange between them. AI\_REVIEW output is advisory only — it proposes; OP decides; the real target changes only outside AI\_REVIEW.
 </Warning>
-
-<Note>
-  AI_REVIEW output is advisory only — it proposes; OP decides; the real target changes only outside AI_REVIEW.
-</Note>
 
 ## Authority Order for AI_REVIEW
 

@@ -1,7 +1,7 @@
 ---
-title: "GitHub Pages Discovery Set Protocol v1"
+title: "GitHub Pages Machine-Readable Discovery Protocol v1"
 sidebarTitle: "Pages Discovery Set"
-description: "An LLM protocol for generating machine-readable discovery files (llms.txt, sitemap.xml, robots.txt) for GitHub Pages sites with correct path rules per deployment type."
+description: "LLM protocol for generating llms.txt, raw-manifest.json, sitemap, and robots.txt for GitHub Pages with correct URL path rules per deployment type."
 ---
 
 This protocol generates a machine-readable discovery layer for GitHub Pages deployments. It handles `llms.txt`, `raw-manifest.json`, `sitemap.xml`, and `robots.txt` with correct URL path rules for each GitHub Pages deployment type. It applies only to artifacts published through GitHub Pages — not to generic static hosting, non-GitHub web hosting, SaaS apps, backend apps, CMS sites, or any other deployment target. The Discovery Set is infrastructure: it helps crawlers, bots, LLM readers, and external systems understand the published artifact without competing with the human page.
@@ -77,6 +77,22 @@ If `OWNER`, `REPO`, `PAGES_TYPE`, custom domain state, `SITE_ROOT`, or `DISCOVER
   DISCOVERY_ROOT = https://example.com/
   ```
 </Accordion>
+
+## Publication Variables
+
+Before generating discovery files, close all of the following variables:
+
+| Variable | Description |
+|---|---|
+| `SITE_ROOT` | Absolute URL where the GitHub Pages artifact begins |
+| `DOMAIN_ROOT` | Absolute URL of the bare Pages host or custom domain |
+| `PROJECT_ROOT` | Optional project subpath below `DOMAIN_ROOT`. For project sites without custom domain, usually `/REPO/` |
+| `CURRENT_PAGE_URL` | Absolute canonical URL of the current HTML page |
+| `DISCOVERY_ROOT` | Root where discovery files live — default: `SITE_ROOT` |
+| `LLMS_URL` | Resolved URL to `llms.txt` — default: `URL_JOIN(DISCOVERY_ROOT, "llms.txt")` |
+| `RAW_MANIFEST_URL` | Resolved URL to `raw-manifest.json` — default: `URL_JOIN(DISCOVERY_ROOT, "raw-manifest.json")` |
+| `SITEMAP_URL` | Resolved URL to `sitemap.xml` — default: `URL_JOIN(DISCOVERY_ROOT, "sitemap.xml")` |
+| `ROBOTS_URL` | Resolved URL to `robots.txt` — authoritative: `URL_JOIN(DOMAIN_ROOT, "robots.txt")` / companion: `URL_JOIN(DISCOVERY_ROOT, "robots.txt")` |
 
 ## URL Join Rule
 
